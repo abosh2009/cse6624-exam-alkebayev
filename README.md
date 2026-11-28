@@ -33,9 +33,6 @@ Open index.html with Live Server.
 - Bootstrap 5: navbar, cards, modal, accordion, offcanvas
 - Responsive, breakpoint at 768px
 
-## AI tools used
-- Claude: helped with JavaScript and checking the brief
-- Gemini: made the logo, icon and all pictures in images/
 
 ## Screenshots
 See /screenshots
