@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<!-- CSE6624 | Abilkhair Alkebayev | 93 | niche-2 -->
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitClub Satbayev · Contact · Abilkhair Alkebayev</title>
+  <meta name="description" content="FitClub: student fitness and gym club at Satbayev University, Almaty.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable fc-skip" href="#fc-main">Skip to main content</a>
+
+  <nav class="navbar navbar-expand-lg fc-navbar fixed-top" data-bs-theme="dark" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <img src="images/icon-white.png" alt="" width="52" height="32" class="me-2">FitClub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#fcMenu"
+              aria-controls="fcMenu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="fcMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+          <li class="nav-item"><a class="nav-link" href="planner.html">My planner</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+          <li class="nav-item my-2 my-lg-0">
+            <button class="btn btn-sm btn-outline-light fc-theme-btn" type="button" aria-pressed="false">Light mode</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="fc-main">
+    <header class="fc-page-head">
+      <div class="container">
+        <p class="fc-kicker">Contacts</p>
+        <h1 class="fc-title">Contact us</h1>
+        <p class="lead mb-0">Come to the sports hall, write to us in Telegram or send a message with the form below.</p>
+      </div>
+    </header>
+
+    <!-- contact info and form -->
+    <section id="fc-contact" class="fc-section" aria-labelledby="fcContactTitle">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2 id="fcContactTitle" class="fc-h2">Find us</h2>
+            <address class="mb-4">
+              <strong class="fc-display d-block mb-1">FitClub · Sports hall</strong>
+              Satbayev University, 22 Satbayev St, Almaty 050013
+            </address>
+
+            <h3 class="h5">Opening hours</h3>
+            <table class="table fc-hours mb-4">
+              <caption class="visually-hidden">FitClub opening hours</caption>
+              <tbody>
+                <tr><th scope="row">Monday – Friday</th><td>18:00 – 21:00</td></tr>
+                <tr><th scope="row">Saturday</th><td>10:00 – 12:00 (hill run)</td></tr>
+                <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+              </tbody>
+            </table>
+
+            <h3 class="h5">Online</h3>
+            <ul class="fc-socials mb-4">
+              <li><span>Email</span><a href="mailto:fitclub@example.kz">fitclub@example.kz</a></li>
+              <li><span>Telegram</span><a href="https://t.me/" target="_blank" rel="noopener">@fitclub_satbayev</a> <small>(placeholder)</small></li>
+              <li><span>Instagram</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">@fitclub.satbayev</a> <small>(placeholder)</small></li>
+              <li><span>Phone</span><a href="tel:+77000000093">+7 700 000 00 93</a></li>
+            </ul>
+
+            <button class="btn fc-btn-main" type="button" data-bs-toggle="modal" data-bs-target="#fcJoinModal">Join the club</button>
+          </div>
+
+          <div class="col-lg-7">
+              <form id="fcContactForm" class="card card-body p-4" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fcCName" class="form-label">Your name</label>
+                    <input id="fcCName" aria-describedby="fcCNameError" class="form-control" type="text" required>
+                    <div class="invalid-feedback" id="fcCNameError">Please enter your name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="fcCEmail" class="form-label">Email</label>
+                    <input id="fcCEmail" aria-describedby="fcCEmailError" class="form-control" type="email" required>
+                    <div class="invalid-feedback" id="fcCEmailError">Please enter a valid email.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="fcCTopic" class="form-label">Topic</label>
+                    <select id="fcCTopic" class="form-select">
+                      <option>Training question</option><option>Injury or health</option><option>Club events</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="fcCMsg" class="form-label">Message</label>
+                    <textarea id="fcCMsg" aria-describedby="fcCMsgError" class="form-control" rows="4" data-min-length="10" required></textarea>
+                    <div class="invalid-feedback" id="fcCMsgError">Please write at least 10 characters.</div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn fc-btn-main" type="submit">Send message</button>
+                    <p id="fcContactStatus" class="fc-form-status mt-3 mb-0" role="status"></p>
+                  </div>
+                </div>
+              </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- map -->
+    <section id="fc-map" class="fc-section fc-band" aria-labelledby="fcMapTitle">
+      <div class="container">
+        <h2 id="fcMapTitle" class="fc-h2">On the map</h2>
+        <div class="fc-map">
+          <p class="fc-display fs-3 mb-1">Map placeholder</p>
+          <p class="mb-3">Satbayev University, 22 Satbayev St, Almaty · the main gate is the run club start point</p>
+          <a class="btn fc-btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Satbayev+University+Almaty"
+             target="_blank" rel="noopener">Open in Google Maps <span class="visually-hidden">(opens in a new tab)</span>↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- join form -->
+  <div class="modal fade" id="fcJoinModal" tabindex="-1" aria-labelledby="fcJoinTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <form class="modal-content" id="fcJoinForm" novalidate>
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="fcJoinTitle">Join FitClub</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-2">
+            <label for="fcName" class="form-label">Full name</label>
+            <input id="fcName" aria-describedby="fcNameError" class="form-control" type="text" required>
+            <div class="invalid-feedback" id="fcNameError">Please enter your name.</div>
+          </div>
+          <div class="mb-2">
+            <label for="fcEmail" class="form-label">University email</label>
+            <input id="fcEmail" aria-describedby="fcEmailError" class="form-control" type="email" required>
+            <div class="invalid-feedback" id="fcEmailError">Please enter a valid email.</div>
+          </div>
+          <div class="mb-2">
+            <label for="fcInstitute" class="form-label">Your institute</label>
+            <select id="fcInstitute" aria-describedby="fcInstituteError" class="form-select" required>
+              <option value="">Choose your institute…</option>
+              <option>Institute of Automation and Information Technologies</option>
+              <option>Geology and Oil-gas Business Institute</option>
+              <option>Mining and Metallurgical Institute</option>
+              <option>Institute of Energy and Mechanical Engineering</option>
+              <option>Institute of Architecture and Civil Engineering</option>
+              <option>School of Transport Engineering and Logistics</option>
+              <option>Institute for Project Management</option>
+            </select>
+            <div class="invalid-feedback" id="fcInstituteError">Please choose your institute.</div>
+          </div>
+          <div class="mb-2">
+            <label for="fcYear" class="form-label">Year of study</label>
+            <select id="fcYear" class="form-select">
+              <option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option><option>Master's / PhD</option>
+            </select>
+          </div>
+          <div class="mb-2">
+            <label for="fcLevel" class="form-label">Your level</label>
+            <select id="fcLevel" class="form-select">
+              <option>Beginner</option><option>Intermediate</option><option>Advanced</option>
+            </select>
+          </div>
+          <p id="fcJoinStatus" class="fc-form-status mb-0" role="status"></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn fc-btn-main">Send request</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="fc-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-md-5">
+          <img src="images/logo-dark.png" alt="FitClub at Satbayev University logo" class="fc-footer-logo mb-3" width="220" height="57">
+          <p class="small mb-0">Free student fitness club. Strength, run club and mobility, six days a week on campus.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="fc-display text-white mb-2">Pages</p>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="planner.html">My planner</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <p class="fc-display text-white mb-2">Find us</p>
+          <p class="small mb-0">Sports hall, Satbayev University<br>22 Satbayev St, Almaty 050013<br>
+            <a href="mailto:fitclub@example.kz">fitclub@example.kz</a><br>
+            Telegram: <a href="https://t.me/" target="_blank" rel="noopener">@fitclub_satbayev</a> (placeholder)</p>
+        </div>
+      </div>
+      <div class="border-top border-secondary pt-4 text-center">
+        <p class="fc-watermark mb-1">CSE6624 | Abilkhair Alkebayev | 93 | niche-2</p>
+        <p class="small mb-1">Seed: Hue 317 · Accent 358 · Final exam project</p>
+        <p class="small mb-0">Student project for CSE6624, Institute of Automation and Information Technologies,
+          <a href="https://satbayev.university/en" target="_blank" rel="noopener">Satbayev University</a>. Not an official university website.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

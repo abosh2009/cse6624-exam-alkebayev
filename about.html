@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<!-- CSE6624 | Abilkhair Alkebayev | 93 | niche-2 -->
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitClub Satbayev · About · Abilkhair Alkebayev</title>
+  <meta name="description" content="FitClub: student fitness and gym club at Satbayev University, Almaty.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable fc-skip" href="#fc-main">Skip to main content</a>
+
+  <nav class="navbar navbar-expand-lg fc-navbar fixed-top" data-bs-theme="dark" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <img src="images/icon-white.png" alt="" width="52" height="32" class="me-2">FitClub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#fcMenu"
+              aria-controls="fcMenu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="fcMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+          <li class="nav-item"><a class="nav-link" href="planner.html">My planner</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item my-2 my-lg-0">
+            <button class="btn btn-sm btn-outline-light fc-theme-btn" type="button" aria-pressed="false">Light mode</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="fc-main">
+    <header class="fc-page-head">
+      <div class="container">
+        <p class="fc-kicker">About us</p>
+        <h1 class="fc-title">About FitClub</h1>
+        <p class="lead mb-0">Who we are, what we do and who our coaches are.</p>
+      </div>
+    </header>
+
+    <!-- story -->
+    <section id="fc-story" class="fc-section" aria-labelledby="fcStoryTitle">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <p class="fc-kicker">How it started</p>
+            <h2 id="fcStoryTitle" class="fc-h2">Our story</h2>
+            <p>FitClub started in 2024. Five first-year students trained with one barbell in the sports hall after lectures.
+              Other students wanted to join, so the older ones started to teach them.</p>
+            <p class="mb-0">Now we have a weekly schedule, three student coaches and members from all institutes. The club is still free and run by students.</p>
+          </div>
+          <div class="col-lg-6">
+            <h3 class="h4 mb-3">What we do</h3>
+            <ul class="fc-offer">
+              <li><strong>Coached strength classes</strong>Learning squat, bench press and deadlift.</li>
+              <li><strong>Campus run club</strong>5 km run on Wednesday and a run to Kok-Tobe on Saturday.</li>
+              <li><strong>Mobility &amp; stretch</strong>Yoga and stretching after long days of study.</li>
+              <li><strong>Online booking &amp; planner</strong>Booking classes and a personal planner on this website.</li>
+              <li><strong>Exam-week mode</strong>During exams classes are only 45 minutes.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- satbayev -->
+    <section id="fc-university" class="fc-section fc-band" aria-labelledby="fcUniTitle">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <p class="fc-kicker">Satbayev University · since 1934</p>
+            <h2 id="fcUniTitle" class="fc-h2">FitClub and Satbayev University</h2>
+            <p class="fc-lead">Satbayev University is the oldest technical university in Kazakhstan. Our members study engineering, architecture, IT and geology, so we train after lectures.</p>
+            <ul class="fc-places my-4">
+              <li><strong>Sports hall</strong>Strength and mobility classes</li>
+              <li><strong>Main gate, 22 Satbayev St</strong>Run club start point</li>
+              <li><strong>Main building lobby</strong>Club info desk after lectures on Mondays</li>
+            </ul>
+            <a class="btn fc-btn-ghost btn-sm" href="https://satbayev.university/en" target="_blank" rel="noopener">
+              satbayev.university <span class="visually-hidden">(opens in a new tab)</span>↗
+            </a>
+          </div>
+          <div class="col-lg-7">
+            <h3 class="h5 mb-3 text-body-secondary">Members come from</h3>
+            <ul class="fc-institutes" id="fcInstituteList">
+              <li>Institute of Automation and Information Technologies</li>
+              <li>Geology and Oil-gas Business Institute named after K. Turyssov</li>
+              <li>Mining and Metallurgical Institute named after O.A. Baikonurov</li>
+              <li>Institute of Energy and Mechanical Engineering named after A. Burkitbayev</li>
+              <li>T.K. Bassenov Institute of Architecture and Civil Engineering</li>
+              <li>School of Transport Engineering and Logistics named after M. Tynyshpayev</li>
+              <li>E. Turkebayev Institute for Project Management</li>
+              <li>Any Satbayev student can join</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- coaches -->
+    <section id="fc-coaches" class="fc-section" aria-labelledby="fcCoachesTitle">
+      <div class="container">
+        <p class="fc-kicker">The team</p>
+        <h2 id="fcCoachesTitle" class="fc-h2 mb-5">Student coaches</h2>
+        <div class="fc-coaches">
+          <figure class="fc-coach">
+            <img src="images/coach1.jpg" width="500" height="500" alt="Illustrated portrait of coach Aruzhan with a ponytail and hoodie">
+            <figcaption><strong>Aruzhan</strong>Strength · 4th year, Geology and Oil-gas Business Institute</figcaption>
+          </figure>
+          <figure class="fc-coach">
+            <img src="images/coach2.jpg" width="500" height="500" alt="Illustrated portrait of coach Daniyar in a running jacket">
+            <figcaption><strong>Daniyar</strong>Run club · 3rd year, Institute of Automation and IT</figcaption>
+          </figure>
+          <figure class="fc-coach">
+            <img src="images/coach3.jpg" width="500" height="500" alt="Illustrated portrait of coach Madina with her hair in a bun">
+            <figcaption><strong>Madina</strong>Mobility · 2nd year architecture, former gymnast</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- faq -->
+    <section id="fc-faq" class="fc-section fc-band" aria-labelledby="fcFaqTitle">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <p class="fc-kicker">Questions</p>
+            <h2 id="fcFaqTitle" class="fc-h2">FAQ</h2>
+          </div>
+          <div class="col-lg-8">
+            <div class="accordion" id="fcFaq">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#fcQ1"
+                          aria-expanded="true" aria-controls="fcQ1">Do I need experience?</button>
+                </h3>
+                <div id="fcQ1" class="accordion-collapse collapse show" data-bs-parent="#fcFaq">
+                  <div class="accordion-body">No. Most first-years start with an empty bar and we build up from there. You only need a Satbayev student card.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fcQ2"
+                          aria-expanded="false" aria-controls="fcQ2">How do I book a class?</button>
+                </h3>
+                <div id="fcQ2" class="accordion-collapse collapse" data-bs-parent="#fcFaq">
+                  <div class="accordion-body">Open the Schedule page and press "Book" on a class. Your bookings are kept in this browser.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fcQ3"
+                          aria-expanded="false" aria-controls="fcQ3">What if it snows on run day?</button>
+                </h3>
+                <div id="fcQ3" class="accordion-collapse collapse" data-bs-parent="#fcFaq">
+                  <div class="accordion-body">We move indoors to the treadmills. Check the weather block above before you come.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fc-section fc-promo" aria-labelledby="fcAboutCtaTitle">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <h2 id="fcAboutCtaTitle" class="fc-h2 mb-0">Want to try a class?</h2>
+        <div class="d-flex flex-wrap gap-3">
+          <button class="btn fc-btn-ghost" type="button" data-bs-toggle="modal" data-bs-target="#fcJoinModal">Join the club</button>
+          <a class="btn fc-btn-ghost" href="schedule.html">Book a class</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- join form -->
+  <div class="modal fade" id="fcJoinModal" tabindex="-1" aria-labelledby="fcJoinTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <form class="modal-content" id="fcJoinForm" novalidate>
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="fcJoinTitle">Join FitClub</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-2">
+            <label for="fcName" class="form-label">Full name</label>
+            <input id="fcName" aria-describedby="fcNameError" class="form-control" type="text" required>
+            <div class="invalid-feedback" id="fcNameError">Please enter your name.</div>
+          </div>
+          <div class="mb-2">
+            <label for="fcEmail" class="form-label">University email</label>
+            <input id="fcEmail" aria-describedby="fcEmailError" class="form-control" type="email" required>
+            <div class="invalid-feedback" id="fcEmailError">Please enter a valid email.</div>
+          </div>
+          <div class="mb-2">
+            <label for="fcInstitute" class="form-label">Your institute</label>
+            <select id="fcInstitute" aria-describedby="fcInstituteError" class="form-select" required>
+              <option value="">Choose your institute…</option>
+              <option>Institute of Automation and Information Technologies</option>
+              <option>Geology and Oil-gas Business Institute</option>
+              <option>Mining and Metallurgical Institute</option>
+              <option>Institute of Energy and Mechanical Engineering</option>
+              <option>Institute of Architecture and Civil Engineering</option>
+              <option>School of Transport Engineering and Logistics</option>
+              <option>Institute for Project Management</option>
+            </select>
+            <div class="invalid-feedback" id="fcInstituteError">Please choose your institute.</div>
+          </div>
+          <div class="mb-2">
+            <label for="fcYear" class="form-label">Year of study</label>
+            <select id="fcYear" class="form-select">
+              <option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option><option>Master's / PhD</option>
+            </select>
+          </div>
+          <div class="mb-2">
+            <label for="fcLevel" class="form-label">Your level</label>
+            <select id="fcLevel" class="form-select">
+              <option>Beginner</option><option>Intermediate</option><option>Advanced</option>
+            </select>
+          </div>
+          <p id="fcJoinStatus" class="fc-form-status mb-0" role="status"></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn fc-btn-main">Send request</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="fc-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-md-5">
+          <img src="images/logo-dark.png" alt="FitClub at Satbayev University logo" class="fc-footer-logo mb-3" width="220" height="57">
+          <p class="small mb-0">Free student fitness club. Strength, run club and mobility, six days a week on campus.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="fc-display text-white mb-2">Pages</p>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="planner.html">My planner</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <p class="fc-display text-white mb-2">Find us</p>
+          <p class="small mb-0">Sports hall, Satbayev University<br>22 Satbayev St, Almaty 050013<br>
+            <a href="mailto:fitclub@example.kz">fitclub@example.kz</a><br>
+            Telegram: <a href="https://t.me/" target="_blank" rel="noopener">@fitclub_satbayev</a> (placeholder)</p>
+        </div>
+      </div>
+      <div class="border-top border-secondary pt-4 text-center">
+        <p class="fc-watermark mb-1">CSE6624 | Abilkhair Alkebayev | 93 | niche-2</p>
+        <p class="small mb-1">Seed: Hue 317 · Accent 358 · Final exam project</p>
+        <p class="small mb-0">Student project for CSE6624, Institute of Automation and Information Technologies,
+          <a href="https://satbayev.university/en" target="_blank" rel="noopener">Satbayev University</a>. Not an official university website.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
