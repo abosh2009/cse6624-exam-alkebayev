@@ -1,0 +1,8 @@
+{
+  "note": "Sample data used when the Open-Meteo API cannot be reached",
+  "current": {
+    "temperature_2m": 2.5,
+    "wind_speed_10m": 6.1,
+    "precipitation": 0
+  }
+}
